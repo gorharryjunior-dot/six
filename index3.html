@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospital Management</title>
+<link rel="stylesheet" href="style3.css">
+</head>
+<body>
+<header>
+<h1>MEDI<span>CARE</span></h1>
+<p>Hospital Administration System</p>
+</header>
+<section class="stats">
+<div>Patients<h2 id="count">0</h2></div>
+<div>Hospital Status<h2>Active</h2></div>
+</section>
+<main>
+<h2>Register Patient</h2>
+<form id="form">
+<input id="name" placeholder="Patient Name" required>
+<input id="age" type="number" min="0" placeholder="Age" required>
+<select id="department">
+<option>General</option>
+<option>Dental</option>
+<option>Paediatrics</option>
+<option>Emergency</option>
+</select>
+<button>Register Patient</button>
+</form>
+<h2>Patient Records</h2>
+<table>
+<thead><tr><th>Name</th><th>Age</th><th>Department</th><th>Action</th></tr></thead>
+<tbody id="records"></tbody>
+</table>
+</main>
+<script src="script3.js"></script>
+</body>
+</html>
